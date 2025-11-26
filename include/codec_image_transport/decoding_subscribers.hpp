@@ -43,7 +43,7 @@ private:
       av_log_set_level(AV_LOG_FATAL);
 
       // find a decoder
-      AVCodec *const decoder(avcodec_find_decoder(CodecID));
+      const AVCodec *const decoder(avcodec_find_decoder(CodecID));
       if (!decoder) {
         throw ros::Exception("Cannot find a decoder");
       }
